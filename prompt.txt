@@ -1,0 +1,1 @@
+Build a fresh entry for the make.fun Funniest One-Line Alarm Clock Review bounty: one funny review line under 140 characters, written by main.py to /output/entry.txt.
